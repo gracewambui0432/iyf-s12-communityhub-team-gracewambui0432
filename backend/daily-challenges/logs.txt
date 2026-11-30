@@ -1,0 +1,5 @@
+2026-11-29T16:33:07.074Z | GET / | Status: 200 | 18ms
+2026-11-29T16:34:18.655Z | GET /%20%E2%80%94 | Status: 404 | 11ms
+2026-11-29T16:34:45.589Z | GET /api/posts | Status: 200 | 3ms
+2026-11-29T16:34:45.663Z | GET /favicon.ico | Status: 404 | 3ms
+2026-11-29T16:36:57.563Z | GET /api/posts?author=grace&sort=newest | Status: 200 | 1ms

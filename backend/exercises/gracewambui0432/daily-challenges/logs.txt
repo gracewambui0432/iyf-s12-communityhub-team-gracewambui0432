@@ -3,3 +3,6 @@
 2026-11-29T16:34:45.589Z | GET /api/posts | Status: 200 | 3ms
 2026-11-29T16:34:45.663Z | GET /favicon.ico | Status: 404 | 3ms
 2026-11-29T16:36:57.563Z | GET /api/posts?author=grace&sort=newest | Status: 200 | 1ms
+2026-12-01T08:35:27.383Z | GET / | Status: 200 | 12ms
+2026-12-01T08:35:27.452Z | GET /favicon.ico | Status: 404 | 8ms
+2026-12-01T08:35:50.734Z | GET /api/posts | Status: 200 | 4ms

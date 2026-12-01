@@ -1,4 +1,5 @@
 // Task 21.2: Mongoose Models - Post and Comment
+// Task 21.4: Relationships - Post with Comments
 const mongoose = require('mongoose');
 
 const postSchema = new mongoose.Schema({
@@ -29,13 +30,27 @@ const postSchema = new mongoose.Schema({
     published: {
         type: Boolean,
         default: true
-    }
+    },
+    comments: [{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Comment'
+    }]
 }, {
     timestamps: true
 });
 
 // Add index for searching
 postSchema.index({ title: 'text', content: 'text' });
+
+// Virtual populate - get comments without storing them
+postSchema.virtual('commentList', {
+    ref: 'Comment',
+    localField: '_id',
+    foreignField: 'post'
+});
+
+// Enable virtuals in JSON
+postSchema.set('toJSON', { virtuals: true });
 
 // Instance method
 postSchema.methods.like = function() {

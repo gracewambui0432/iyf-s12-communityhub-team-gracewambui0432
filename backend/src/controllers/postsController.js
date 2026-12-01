@@ -156,3 +156,20 @@ module.exports = {
     deletePost,
     likePost
 };
+const forceDelete = async (req, res, next) => {
+    try {
+        const post = await Post.findByIdAndDelete(req.params.id);
+        if (!post) return res.status(404).json({ error: 'Post not found' });
+        res.json({ message: 'Post force deleted by admin' });
+    } catch (error) { next(error); }
+};
+
+module.exports = {
+    getAllPosts,
+    getPostById,
+    createPost,
+    updatePost,
+    deletePost,
+    likePost,
+    forceDelete
+};

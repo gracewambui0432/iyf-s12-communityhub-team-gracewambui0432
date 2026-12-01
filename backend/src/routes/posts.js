@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const postsController = require('../controllers/postsController');
+const validatePost = require('../middleware/validatePost');
+const asyncHandler = require('../middleware/asyncHandler');
+const ApiError = require('../middleware/ApiError');
+router.get('/', postsController.getAllPosts);
+router.get('/:id', postsController.getPostById);
+router.post('/', validatePost, postsController.createPost);
+router.post('/:id/like', postsController.likePost);
+router.get('/error-test', (req, res, next) => next(new ApiError('Something went wrong', 500)));
+module.exports = router;

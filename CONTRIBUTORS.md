@@ -182,3 +182,31 @@ Lesson 17 - I own this end-to-end
 ### PRs I Reviewed - Week 10
 - https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/56
 - https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/57
+
+
+### Claire Gakuru (@gakuruclaire39-cmd)
+
+### What I Did - Week 10
+Lesson 20 - I own this end-to-end
+
+- All in `backend/exercises/gakuruclaire39-cmd/`
+- 20.1 Middleware - logger middleware, express.json / urlencoded / static, route-specific auth middleware
+- 20.2 Error Handling - ApiError class, asyncHandler wrapper, error handling middleware, validatePost middleware
+- 20.3 Organizing Code - modular structure: src/routes/, src/controllers/, src/middleware/, src/data/, src/app.js, server.js
+- 20.4 Environment Variables - dotenv, .env / .env.example, PORT from process.env, .gitignore for .env
+
+### Daily Challenges - Claire
+- All in `backend/exercises/gakuruclaire39-cmd/daily-challenges/`
+- Day 1: Hello Server - /, /about, /api/time
+- Day 2: User API - GET /api/users, GET /api/users/:id, POST /api/users with validation
+- Day 3: Query Filtering - ?author, ?search, ?page&limit, ?sort
+- Day 4: Logger Middleware - logs method, URL, timestamp, response time, writes to log file
+- Day 5: Comments Endpoint - GET /api/posts/:id/comments, POST comment, DELETE comment
+
+### PRs I Opened - Week 10
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/56
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/57
+
+### PRs I Reviewed - Week 10
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/50
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/54

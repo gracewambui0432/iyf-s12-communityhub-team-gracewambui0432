@@ -189,7 +189,6 @@ Lesson 17 - I own this end-to-end
 ### What I Did - Week 10
 Lesson 20 - I own this end-to-end
 
-- All in `backend/exercises/gakuruclaire39-cmd/`
 - 20.1 Middleware - logger middleware, express.json / urlencoded / static, route-specific auth middleware
 - 20.2 Error Handling - ApiError class, asyncHandler wrapper, error handling middleware, validatePost middleware
 - 20.3 Organizing Code - modular structure: src/routes/, src/controllers/, src/middleware/, src/data/, src/app.js, server.js
@@ -210,3 +209,31 @@ Lesson 20 - I own this end-to-end
 ### PRs I Reviewed - Week 10
 - https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/50
 - https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/54
+
+
+## Week 11: Databases (SQL & NoSQL) & Authentication
+
+### Grace Wambui (@gracewambui0432) - Team Lead
+**Lesson 21 Tasks:**
+- Task 21.1: MongoDB Setup - Atlas cluster, Mongoose, database connection
+- Task 21.2: Mongoose Models - Post Model & Comment Model with validation, indexes
+- Task 21.3: CRUD with Mongoose - pagination, search, sort, create, update, delete, like
+- Task 21.4: Relationships - Posts with Comments, virtual populate
+- Task 21.5: SQL Fundamentals (SQLite) - posts table, JOIN with users, SQL vs NoSQL
+
+**Daily Challenges (Grace):**
+- Day 1: Connect to MongoDB
+- Day 2: User Registration
+- Day 3: Protected Routes
+- Day 4: User Profile
+- Day 5: Authorization
+
+**Location:** `backend/daily-challenges/` + `backend/exercises/gracewambui0432/`
+
+**PRs I Opened - Week 11**
+- [#64](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/64)
+- [#65](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/65)
+
+**PRs I Reviewed - Week 11**
+- [#69](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/69)
+- [#71](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/71)

@@ -1,3 +1,5 @@
+require('dotenv').config();
+const express = require('express');
 const logger = require('./exercises/gracewambui0432/daily-challenges/day4-logger');
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -166,9 +168,6 @@ app.patch('/api/posts/:id/like', (req, res) => {
     res.json(post);
 });
 
-require('dotenv').config();
-const app = require('./src/app');
-const PORT = process.env.PORT || 3000;
 const NODE_ENV = process.env.NODE_ENV || 'development';
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);

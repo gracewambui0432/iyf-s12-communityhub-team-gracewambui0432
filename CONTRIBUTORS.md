@@ -158,3 +158,27 @@ Lesson 17 - I own this end-to-end
 ## PRs I Reviewed - Week 9
 - https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/44
 - https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/40
+
+## Week 10: Backend Basics - Node.js & Express
+
+### Grace Wambui (@gracewambui0432) - Team Lead
+- **Lesson 19 Tasks:**
+    - Task 19.1: Node.js Basics - hello.js, built-in modules
+    - Task 19.2: Express Setup - server.js, basic routes
+    - Task 19.3: Request & Response - params, query strings
+    - Task 19.4: Building Posts API - full CRUD for posts
+- **Daily Challenges (Grace):**
+    - Day 1: Hello Server
+    - Day 2: User API
+    - Day 3: Query Filtering
+    - Day 4: Logger Middleware
+    - Day 5: Comments Endpoint
+- Location: `backend/exercises/gracewambui0432/`
+
+### PRs I Opened - Week 10
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/50
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/54
+
+### PRs I Reviewed - Week 10
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/56
+- https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/57

@@ -1,3 +1,4 @@
+// Task 21.2: Mongoose Models - Post and Comment
 const mongoose = require('mongoose');
 
 const postSchema = new mongoose.Schema({

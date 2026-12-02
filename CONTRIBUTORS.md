@@ -237,3 +237,28 @@ Lesson 20 - I own this end-to-end
 **PRs I Reviewed - Week 11**
 - [#69](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/69)
 - [#71](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/71)
+
+### Claire Gakuru (@gakuruclaire39-cmd)
+**What I Did - Week 11**
+**Lesson 22 - I own this end-to-end**
+- Task 22.1: User Model - User schema with bcrypt password hashing, email validation, role
+- Task 22.2: Registration & Login - Register, login, getMe with JWT token generation
+- Task 22.3: Auth Middleware - protect, optionalAuth, restrictTo middleware, protected routes
+- Task 22.4: User-Post Relationship - Post author linked to User, only author can edit/delete
+- Task 22.5: Security Hardening - Input validation, .env secrets, password hashing, generic login errors
+
+**Daily Challenges - Claire**
+All in `backend/daily-challenges/`
+- Day 1: Connect to MongoDB - Atlas + test route
+- Day 2: User Registration - email validation, password hashing, duplicate check, JWT
+- Day 3: Protected Routes - verifies JWT, attaches user, 401 for invalid/missing token
+- Day 4: User Profile - GET /api/users/me, PUT /api/users/me, GET /api/users/:id/posts
+- Day 5: Authorization - only own posts, admin can edit any, proper error messages
+
+**PRs I Opened - Week 11**
+- [#69](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/69)
+- [#71](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/71)
+
+**PRs I Reviewed - Week 11**
+- [#64](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/64)
+- [#65](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/65)

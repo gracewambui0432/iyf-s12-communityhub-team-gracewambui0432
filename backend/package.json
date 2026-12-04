@@ -17,11 +17,10 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.1"
   },
- gracewambui0432/task-23-23.5-production-build
   "devDependencies": {
     "nodemon": "^3.1.14"
+  },
   "allowScripts": {
     "better-sqlite3@13.2.0": true
- main
   }
 }

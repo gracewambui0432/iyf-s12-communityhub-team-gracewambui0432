@@ -14,3 +14,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+## Task 21.5: SQL vs NoSQL
+
+I would choose SQL over NoSQL when my data is highly structured and relationships matter, like users linked to posts and comments, because foreign keys and JOINs keep the data consistent. SQL is also better when I need strong transactions, for example making sure a payment and an order update together or neither does. I would stick with NoSQL like MongoDB for CommunityHub when the data is flexible, fast-changing, and I need to scale quickly without a fixed schema.

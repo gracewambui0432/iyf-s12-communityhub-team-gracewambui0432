@@ -1,5 +1,6 @@
 // Task 21.2: Mongoose Models - Post and Comment
 // Task 21.4: Relationships - Post with Comments
+// Task 22.4: User-Post Relationship - author is now ObjectId ref User
 const mongoose = require('mongoose');
 
 const postSchema = new mongoose.Schema({
@@ -16,7 +17,8 @@ const postSchema = new mongoose.Schema({
         minlength: [10, 'Content must be at least 10 characters']
     },
     author: {
-        type: String,
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'User',
         required: [true, 'Author is required']
     },
     likes: {
@@ -39,28 +41,23 @@ const postSchema = new mongoose.Schema({
     timestamps: true
 });
 
-// Add index for searching
 postSchema.index({ title: 'text', content: 'text' });
 
-// Virtual populate - get comments without storing them
 postSchema.virtual('commentList', {
     ref: 'Comment',
     localField: '_id',
     foreignField: 'post'
 });
 
-// Enable virtuals in JSON
 postSchema.set('toJSON', { virtuals: true });
 
-// Instance method
 postSchema.methods.like = function() {
     this.likes++;
     return this.save();
 };
 
-// Static method
-postSchema.statics.findByAuthor = function(author) {
-    return this.find({ author: new RegExp(author, 'i') });
+postSchema.statics.findByAuthor = function(authorId) {
+    return this.find({ author: authorId });
 };
 
 module.exports = mongoose.model('Post', postSchema);

@@ -1,0 +1,13 @@
+{
+  "name": "day1-mongodb-connection",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}

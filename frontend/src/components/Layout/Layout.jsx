@@ -8,6 +8,7 @@ export default function Layout({ children }) {
         <Link to="/posts" style={{ color: 'white' }}>Posts</Link>
         <Link to="/create" style={{ color: 'white' }}>Create Post</Link>
         <Link to="/about" style={{ color: 'white' }}>About</Link>
+        <Link to="/login" style={{ color: 'white' }}>Login</Link>
       </nav>
       <main style={{ padding: '20px' }}>{children}</main>
     </div>

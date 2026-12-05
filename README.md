@@ -33,76 +33,83 @@ See `CONTRIBUTORS.md` for full contribution details.
 - **Authentication:** JWT (JSON Web Token)
 - **Deployment:** Vercel (Frontend), Render (Backend)
   
-### Installation
+# Community Hub
+
+## Installation
 
 1. Clone the repository
-   ```bash
-   git clone https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432.git
-   cd iyf-s12-communityhub-team-gracewambui0432
-   ```
+```bash
+git clone https://github.com/your-username/community-hub.git
+cd community-hub
+```
 
 2. Install backend dependencies
-  ```
-   cd backend
-   npm install
-  ```
+```bash
+cd backend
+npm install
+```
 
 3. Install frontend dependencies
-   ```
-   cd ../frontend
-   npm install
-   ```
-   
-  4.  Set up environment variablesBackend - backend/.env
-    ```
-    PORT=5000
-   MONGO_URI=your_mongodb_atlas_uri
-   JWT_SECRET=your_jwt_secret
-   ```
+```bash
+cd ../frontend
+npm install
+```
 
-5. Frontend - frontend/.env
-  ```
-  VITE_API_URL=https://iyf-s12-communityhub-team-gracewambui0432.onrender.comRun development servers
-  ```
+4. Set up environment variables
 
-6. Terminal 1 - Backend
+Backend - backend/.env
+```env
+PORT=5000
+MONGO_URI=your_mongodb_atlas_uri
+JWT_SECRET=your_jwt_secret
 ```
-  cd backend
-   npm run dev
-```
-  7. Terminal 2 - Frontend
-```
-  cd frontend
-   npm run dev
-```
-   Frontend will run on http://localhost:5173
-   Backend will run on http://localhost:5000
 
+Frontend - frontend/.env
+```env
+VITE_API_URL=https://iyf-s12-communityhub-team-gracewambui0432.onrender.com
+```
+
+5. Run development servers
+
+Terminal 1 - Backend
+```bash
+cd backend
+npm run dev
+```
+
+Terminal 2 - Frontend
+```bash
+cd frontend
+npm run dev
+```
+
+Frontend will run on http://localhost:5173
+Backend will run on http://localhost:5000
 
 ## API Endpoints
 
 ### Auth
 | Method | Endpoint | Description | Auth Required |
 | --- | --- | --- | --- |
-| POST | `/api/auth/register` | Register user | No |
-| POST | `/api/auth/login` | Login user | No |
-| GET | `/api/auth/me` | Get current user | Yes |
+| POST | /api/auth/register | Register user | No |
+| POST | /api/auth/login | Login user | No |
+| GET | /api/auth/me | Get current user | Yes |
 
 ### Posts
 | Method | Endpoint | Description | Auth Required |
 | --- | --- | --- | --- |
-| GET | `/api/posts` | Get all posts | No |
-| GET | `/api/posts/:id` | Get single post | No |
-| POST | `/api/posts` | Create post | Yes |
-| PUT | `/api/posts/:id` | Update post | Yes |
-| DELETE | `/api/posts/:id` | Delete post | Yes |
+| GET | /api/posts | Get all posts | No |
+| GET | /api/posts/:id | Get single post | No |
+| POST | /api/posts | Create post | Yes |
+| PUT | /api/posts/:id | Update post | Yes |
+| DELETE | /api/posts/:id | Delete post | Yes |
 
 ### Comments & Likes
 | Method | Endpoint | Description | Auth Required |
 | --- | --- | --- | --- |
-| POST | `/api/posts/:id/like` | Like / Unlike post | Yes |
-| POST | `/api/posts/:id/comments` | Add comment | Yes |
-| DELETE | `/api/posts/:id/comments/:commentId` | Delete comment | Yes |
+| POST | /api/posts/:id/like | Like / Unlike post | Yes |
+| POST | /api/posts/:id/comments | Add comment | Yes |
+| DELETE | /api/posts/:id/comments/:commentId | Delete comment | Yes |
 
 ## Project Structure
 ```

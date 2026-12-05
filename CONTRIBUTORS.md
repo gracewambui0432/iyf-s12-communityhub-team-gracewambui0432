@@ -262,3 +262,44 @@ All in `backend/daily-challenges/`
 **PRs I Reviewed - Week 11**
 - [#64](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/64)
 - [#65](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/65)
+
+
+## Week 12: Deployment & Final Project
+
+### Grace Wambui (@gracewambui0432) - Team Lead
+
+### What I Did - Week 12 Lesson 23 - I own this end-to-end
+
+Task 23.1: Connect React to API - API service with auth headers, generic request, authAPI, postsAPI, commentsAPI
+Task 23.2: Authentication Context - AuthProvider, useAuth, ProtectedRoute component
+Task 23.3: Enable CORS - Installed cors, configured allowed origins, credentials, methods
+Task 23.4: Environment Variables - Backend .env.example, Frontend .env.example, config validation
+Task 23.5: Production Build - Built React for production, served static files from Express, updated package.json scripts
+
+### PRs I Opened - Week 12
+- [#90](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/90)
+- [#82](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/82)
+
+
+### PRs I Reviewed - Week 12
+- [#85](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/85)
+- [#86](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/86)
+  
+
+### Claire Gakuru (@gakuruclaire39-cmd)
+
+### What I Did - Week 12 Lesson 24 - I own this end-to-end
+
+Task 24.1: Deploy Backend to Render - Created Render web service, configured build/start commands, added environment variables
+Task 24.2: Deploy Frontend to Vercel - Imported project, configured Vite, added VITE_API_URL, deployed
+Task 24.3: Alternative - Full Deploy to Render - Build setup, served frontend from backend
+Task 24.4: Health Check & Monitoring - Added /api/health endpoint, configured Render health check
+Task 24.5: Final Polish - All CRUD works, auth works, protected routes, responsive design, no console errors, README updated
+
+### PRs I Opened - Week 12
+- [#85](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/85)
+- [#86](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/86)
+  
+### PRs I Reviewed - Week 12
+- [#90](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/90)
+- [#82](https://github.com/gracewambui0432/iyf-s12-communityhub-team-gracewambui0432/pull/82)

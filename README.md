@@ -165,3 +165,4 @@ We create a branch, make a change, open a PR, review each other, then merge.
 **Lighthouse Report - After Fix:**
 - Accessibility: 93
 - Best Practices: 100
+  
